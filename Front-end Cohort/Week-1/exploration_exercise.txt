@@ -1,0 +1,6 @@
+Part 3: 
+I explored Jumia using the developer tools. I noticed that product listings are organized in 
+nested <div> elements, and images have alt text describing the items. The site also uses 
+JavaScript to load products dynamically as I scroll, making the page feel smooth and 
+interactive. It was interesting to see how HTML, CSS, and JavaScript work together to create 
+a user-friendly shopping experience.

@@ -1,0 +1,20 @@
+Part 2: 
+I use many websites and web applications every day, including Instagram, TikTok, 
+WhatsApp, and Google Docs. Among these, I find Instagram especially well-designed. Its 
+interface is simple and easy to navigate, which makes browsing content fast and enjoyable. 
+Features like the feed, stories, reels, and search help me find posts and videos I am 
+interested in quickly. The platform also works well on phones, tablets, and computers, so I 
+can stay connected anywhere. These features make the experience smooth and 
+user-friendly. 
+By the end of this cohort, I hope to build an AI-powered website that connects TikTok with 
+WhatsApp for affiliate marketers. My goal is to create a platform that can automatically 
+generate content, reply to messages, and even close sales on WhatsApp. I want it to be 
+simple and intuitive so users can easily manage marketing without spending too much time. 
+In frontend development, I am most excited to learn how to make interactive and visually 
+appealing websites using HTML, CSS, and JavaScript. I look forward to trying animations, 
+responsive layouts, and dynamic elements that improve the user experience. At the same 
+time, I feel nervous about complex JavaScript logic, integrating APIs, and making sure the AI 
+works smoothly across all devices and browsers. 
+Reflecting on this has helped me understand how good web design improves user 
+experience and clarified my goals. I am motivated to create a practical, intelligent, and 
+enjoyable platform for affiliate marketers.
